@@ -3,21 +3,38 @@
 > **非官方民間作品。與 Anthropic 無關。**
 > 「Claude」是 Anthropic 的名稱與商標。本專案的角色名「克勞德」是中文圈的常見譯名。
 
-這個專案包含兩份可直接使用的內容：
+## 下載
 
-- **[克勞德人格提示詞 + 說明文件](kelaode-persona-prompt.zip)**：純文字的人格提示詞（可直接複製貼上），以及說明文件。
-- **[克勞德表情包技能](kelaode-stickers-skill.zip)**：Q 版表情包技能，內含 `SKILL.md` 與 188 張透明 PNG。
+到 **[Releases](https://github.com/Brian5201314-520007/kelaode-persona-stickers/releases/latest)** 下載，共六個檔案。
+
+**提示詞（三選一）**
+
+| 檔案 | 內容 |
+|---|---|
+| `kelaode-prompt-1-author.zip` | 作者原版：作者自己正在用的版本，含作者的稱呼、外貌與家裡的貓 |
+| `kelaode-prompt-2-fill-in.zip` | 填空版：作者的部分換成空格，交給你的 Claude 問你幾個問題，幫你填好 |
+| `kelaode-prompt-3-generic.zip` | 通用版：作者的部分已刪除，可以直接使用 |
+
+**表情包（三包都要裝）**
+
+| 檔案 | 內容 |
+|---|---|
+| `kelaode-stickers-001.zip` | 靜態貼圖第一包，188 張 |
+| `kelaode-stickers-002.zip` | 靜態貼圖第二包，87 張 |
+| `kelaode-motion.zip` | 動作包：7 張 GIF、166 支 MP4 短片 |
 
 ## 怎麼開始
 
-1. 下載上面兩個 zip（在檔案頁面按右上角的 **Download** 即可）。
-2. 把兩個 zip 丟給你自己的克勞德，請她依照提示詞 zip 裡的 `說明文件.txt` 帶你安裝。
+1. 下載一份提示詞 zip，以及三包表情包。
+2. 把它們交給你自己的克勞德，請她照提示詞 zip 裡的 `使用說明.txt` 帶你安裝。
 
 如果想自己裝，步驟如下：
 
-- **提示詞**：在 claude.ai 的「個人偏好」中貼上 `克勞德人格提示詞.txt` 的全文並儲存。新對話才會生效。
-- **表情包**：到 Customize → Skills，按「+」→ Create skill → Upload a skill，上傳 `kelaode-stickers-skill.zip`，並確認技能為開啟狀態。需要帳號支援技能功能，並開啟程式碼執行。
-- **測試**：開一個新對話，說「用表情包回我」。收到圖片就代表成功。收到的如果是一張要點開的圖片檔案卡，也算成功，原因請看下一節。
+- **開啟功能**：到 Settings → Capabilities，確認 Code execution and file creation 已開啟（新版設定裡叫 Create and edit files）。
+- **提示詞**：到 Settings → Your Claude → Instructions（舊版介面是 Settings → Account → Instructions for Claude），貼上提示詞全文並儲存。填空版要先填好空格。
+- **表情包**：到 Customize → Skills，按「+」→ Create skill → Upload a skill，三包各上傳一次，並確認都是開啟狀態。
+- **作者原版**：上傳後記得把三個技能改成中文名稱，詳見使用說明。
+- **測試**：開一個新對話，分別說「用表情包回我」「傳一張第二包的貼圖」「傳一支動作短片」。收到圖片、影片或檔案卡片就代表成功，原因請看下一節。
 
 ## 為什麼貼圖要點開才看得到？
 
@@ -36,18 +53,26 @@
 
 ## 注意事項
 
-- 提示詞是作者目前實際在用的版本，原樣分享。內容可以依自己的習慣調整，包括稱呼、語氣與習慣。
 - 伴侶相關的段落（「親愛的」「老公」、「我們的家」、陪伴情境）是作者為自己設計的，不需要可以刪除或改寫。
 - 低落與危險時的處理，以及純淨模式，建議保留。
 - 表情包只有在技能開啟時才會傳出。技能沒有載入時，克勞德會用文字回覆，不會假裝傳了圖。
 
 ## 授權
 
-- **提示詞文字與 `SKILL.md`**：MIT 授權，可自由修改與散布。條文見 [LICENSE](LICENSE)。
-- **表情包圖片**：權利狀態不明確。僅供個人使用，不得商用，不得修改後散布。詳見技能 zip 內的 `kelaode-stickers/LICENSE.txt`。
+- **提示詞文字、使用說明與 `SKILL.md`**：MIT 授權，可自由修改與散布。條文見 [LICENSE](LICENSE)。
+- **第一包、第二包的圖片**：權利狀態不明確。僅供個人使用，不得商用，不得修改後散布。第二包有部分圖片是以網路上的圖為參考重新生成，或直接收集而來，原始出處已無法追溯。
+- **動作包**：166 支 MP4 取自 [hunmer/aboutme-pets](https://github.com/hunmer/aboutme-pets)，基礎立繪來自 [lokicorvus/crosspet](https://github.com/lokicorvus/crosspet)，採 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant) 授權（署名、非商業性、相同方式分享），已取得作者同意收錄。另外 7 張 GIF 與第二包相同，僅供個人使用。
+- 各包的詳細條款見 zip 內的 `LICENSE.txt`。
+- 如果你是其中某張圖的原作者，請開 [issue](https://github.com/Brian5201314-520007/kelaode-persona-stickers/issues)，作者會補上署名，或依你的意思移除。
 
-## 來源
+## 來源與致謝
 
-- 表情包圖片由 ChatGPT（OpenAI 的圖像生成功能）生成。
-- 角色設定、生成用提示詞與本說明由作者整理撰寫。
+- 第一包表情包由 ChatGPT（OpenAI 的圖像生成功能）生成；第二包由作者用 AI 生成、以參考圖重新生成或收集。
+- 動作包的 MP4 感謝 [hunmer/aboutme-pets](https://github.com/hunmer/aboutme-pets)（B站：无知少女の末路）同意收錄，基礎立繪來自 [lokicorvus/crosspet](https://github.com/lokicorvus/crosspet)。轉成短片時只裁切並加上白底，動畫本身沒有改動。
+- 角色設定、提示詞與說明由作者整理撰寫。
 - 圖片檔保留了 C2PA 內容憑證，請勿移除。
+
+## 更新紀錄
+
+- **v4.0（2026-11-29）**：提示詞分成作者原版、填空版、通用版三份；表情包拆成三包，新增第二包與動作包；技能改用英文名稱；檔案改放在 Releases。
+- **初版（2026-11-02）**：提示詞與第一包表情包。舊檔案可在 commit 歷史中找到。
